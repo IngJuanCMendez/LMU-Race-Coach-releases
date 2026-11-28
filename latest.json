@@ -1,5 +1,5 @@
 {
- "version": "0.6.0",
- "file": "versiones/Kerbo-Race-Coach-v0.6.0.zip",
- "notes": "- Nuevo nombre: Kerbo Race Coach, con icono propio (ya no sale el de Python en la barra de tareas). Al abrir se crea el acceso directo nuevo en el Escritorio y se quita el viejo.\n- Compatibilidad con iRacing: la app detecta sola si está abierto LMU o iRacing (o elige uno en Ajustes → Simulador). iRacing no necesita configuración.\n- En iRacing funciona el coaching por curva, delta, rivales, combustible, estrategia, banderas, lluvia, consistencia, amigos, debrief e IA.\n- Limitaciones de iRacing: no publica deslizamiento por rueda ni señal de TC actuando; el patinaje se estima con la deriva trasera y los bloqueos solo se ven vía ABS. Llantas solo se actualizan en pits.\n- El diagnóstico ahora también revisa iRacing."
+ "version": "0.7.0",
+ "file": "versiones/Kerbo-Race-Coach-v0.7.0.zip",
+ "notes": "- Cambia el auto por voz: «sube el TC», «ABS a 4», «reparto adelante», «mapa de motor a 2», «deshaz», y «aplícalo» para que el coach haga el cambio que te sugirió (página Auto y pits).\n- Parada por voz: «parada energía para terminar», «energía al 60 por ciento», «llantas medias», «sin llantas», «repara todo», «¿qué tengo en la parada?».\n- Voces neuronales: ElevenLabs, Azure (incluye voz colombiana) o Piper (gratis, sin internet). Reconocimiento con ElevenLabs Scribe o Whisper.\n- Si te falta poca energía, te dice cuánto ahorrar y dónde levantar en vez de mandarte a pits.\n- Arreglos con tus datos: amarillas una vez por bandera y aviso de auto detenido adelante; rivales con marca y apellido; sin parciales absurdos en la vuelta de salida; el setup de cada sesión se guarda siempre."
 }
