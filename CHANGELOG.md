@@ -2,6 +2,11 @@
 
 La app se actualiza sola (*Ajustes → Buscar actualizaciones*) y conserva tus sesiones y tu configuración.
 
+## v0.7.1 — 2026-11-28
+
+- Lee tus teclas de cada simulador: en Auto y pits ves qué tienes asignado en LMU e iRacing (teclado o volante). Si el juego ya tiene una tecla para TC, ABS, reparto o mapa, la app usa esa; si solo está en el volante, te dice qué tecla asignar y dónde.
+- Página nueva «Voz y radio» con la voz del ingeniero (Windows, ElevenLabs, Azure, Piper) y el reconocimiento de voz.
+
 ## v0.7.0 — 2026-11-28
 
 - **Cambia el auto por voz**: «sube el TC», «ABS a 4», «TC slip a 3», «reparto adelante», «mapa de motor a 2»,
