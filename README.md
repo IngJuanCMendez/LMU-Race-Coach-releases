@@ -13,6 +13,8 @@ Ingeniero de pista por voz para **Le Mans Ultimate** e **iRacing**: te dice en q
 
 La app se actualiza sola desde aquí (*Ajustes → Buscar actualizaciones*), conservando tus sesiones y tu configuración.
 
+**Historial completo de cambios: [CHANGELOG.md](CHANGELOG.md)**
+
 ## Novedades v0.7.0
 
 - Cambia el auto por voz: «sube el TC», «ABS a 4», «reparto adelante», «mapa de motor a 2», «deshaz», y «aplícalo» para que el coach haga el cambio que te sugirió (página Auto y pits).
