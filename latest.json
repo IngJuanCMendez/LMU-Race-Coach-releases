@@ -1,5 +1,5 @@
 {
- "version": "0.7.2",
- "file": "versiones/Kerbo-Race-Coach-v0.7.2.zip",
- "notes": "- Voz masculina con Piper: la voz es_MX-claude-high estaba etiquetada como masculina pero es femenina. Ahora la masculina por defecto es es_MX-ald-medium (México); también está es_ES-davefx-medium (España). Si habías elegido la femenina por error, la app pasa sola a la masculina.\n- «Probar voz» dice qué motor habló y, si tuvo que usar la voz de Windows, por qué."
+ "version": "0.8.0",
+ "file": "versiones/Kerbo-Race-Coach-v0.8.0.zip",
+ "notes": "- Telemetry Coach: tus pedales contra la vuelta de referencia en vivo y la próxima frenada con su marcha y velocidades.\n- Importa vueltas de iRacing (.ibt) como referencia: tuyas, de amigos o de Garage 61 (página Telemetría).\n- Corner Coach: entrada, vértice y salida de cada curva contra la referencia, en tabla y como overlay.\n- Live Battle: tramo por tramo contra el de adelante y el de atrás de tu clase; el coach dice dónde le ganas y dónde pierdes.\n- Overlays nuevos: Relative, Posiciones, Radar, Barras LED, Entradas, Corner Coach y Live Battle (página Overlays).\n- Di «Kerbo» para hablarle al coach sin apretar el botón (Voz y radio).\n- Panel del celular con próxima frenada, última curva y Live Battle."
 }

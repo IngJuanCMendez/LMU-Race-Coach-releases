@@ -2,6 +2,16 @@
 
 La app se actualiza sola (*Ajustes → Buscar actualizaciones*) y conserva tus sesiones y tu configuración.
 
+## v0.8.0 — 2026-12-27
+
+- **Telemetry Coach**: tus pedales contra la vuelta de referencia en vivo (overlay «Entradas» y página Telemetría), con la próxima frenada: a cuántos metros está, la marcha y las velocidades de entrada y vértice de la referencia, y si la vuelta pasada frenaste antes o después.
+- **Importar vueltas de iRacing (.ibt)**: Telemetría → «Importar vuelta de iRacing». Toma la vuelta completa más rápida del archivo (tuya, de un amigo o descargada de Garage 61) y queda elegida en *Comparar contra*.
+- **Corner Coach**: tabla por curva con velocidad de entrada, vértice y salida, marcha, metros de frenada contra la referencia y pérdida. También como overlay con la última curva.
+- **Live Battle**: tramo por tramo contra el auto de adelante y el de atrás de tu clase. Al cerrar la vuelta el coach dice dónde le ganas y dónde pierdes («Contra el Ferrari de Rossi: le ganas 2 décimas en La Source, pierdes 3 en Eau Rouge»), y en pelea cerrada avisa cuando un tramo fue muy distinto.
+- **Overlays nuevos** (página Overlays): Relative, Posiciones de tu clase, Radar (en LMU dibuja cada auto; en iRacing, aviso izquierda/derecha), Barras LED (cambios, limitador, ABS/TC, spotter y banderas), Entradas, Corner Coach y Live Battle. Se arrastran, se bloquean para que los clics pasen al juego, y tienen opacidad y tamaño.
+- **Palabra de activación «Kerbo»**: di «Kerbo», espera el pitido y habla, sin apretar el botón. Con el reconocimiento de Windows también de corrido: «Kerbo, sube el TC».
+- Panel del celular: próxima frenada, última curva y Live Battle.
+
 ## v0.7.2 — 2026-11-28
 
 - Voz masculina con Piper: la voz es_MX-claude-high estaba etiquetada como masculina pero es femenina. Ahora la masculina por defecto es es_MX-ald-medium (México); también está es_ES-davefx-medium (España). Si habías elegido la femenina por error, la app pasa sola a la masculina.
